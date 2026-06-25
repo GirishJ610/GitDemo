@@ -32,6 +32,7 @@ public class ClosingSpecificBrwserWindow {
 			if(title.equals("Human Resources Management Software | OrangeHRM") || title.equals("some other title"))
 			{
 				driver.close();
+				driver.quit();
 			
 			}
 			
